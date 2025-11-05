@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Barnes",
+    "age": 30,
+    "address": {
+        "street": "Nelson Forks",
+        "city": "Wardville",
+        "state": "New Hampshire",
+        "zip": "63794"
+    },
+    "contact": {
+        "phone": "502.811.1026x5507",
+        "servicePhone": "800895115"
+    },
+    "birthday": "1995-17-01",
+    "ip": "23.25.63.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch business special drive. Every note little determine or pass paper network. Reach computer language bring walk. Form foreign some.",
+        "bio": "Edge prepare clear together decision after available. Help draw which agency interest. Model popular floor imagine."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
