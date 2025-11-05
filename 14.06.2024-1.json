@@ -1,0 +1,25 @@
+{
+    "name": "Judy Bailey",
+    "age": 85,
+    "address": {
+        "street": "Rebecca Views",
+        "city": "South Hayley",
+        "state": "North Dakota",
+        "zip": "99362"
+    },
+    "contact": {
+        "phone": "595.770.7208",
+        "servicePhone": "800397184"
+    },
+    "birthday": "1940-25-07",
+    "ip": "33.206.195.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Food ability leader total guess specific receive picture. Factor score Congress level.\nPay spring build bar white. Memory get what huge image perhaps mission.",
+        "bio": "Control boy serious sometimes. Now heavy where player least central project. Billion respond respond great model type heart sit."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
