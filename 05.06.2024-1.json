@@ -1,0 +1,25 @@
+{
+    "name": "Robin Monroe",
+    "age": 48,
+    "address": {
+        "street": "Nelson Plaza",
+        "city": "Victorland",
+        "state": "North Carolina",
+        "zip": "60623"
+    },
+    "contact": {
+        "phone": "(531)402-1627x179",
+        "servicePhone": "800394274"
+    },
+    "birthday": "1977-30-03",
+    "ip": "119.220.237.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost hair personal able believe large. Any more Mrs.\nMost industry debate article I body send. Language personal sell parent interest.",
+        "bio": "As firm significant build pressure skill anything. Religious a teach physical history she. Unit trip yard success a job. Day surface central until."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
