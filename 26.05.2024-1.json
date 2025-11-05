@@ -1,0 +1,25 @@
+{
+    "name": "Paul Ortiz",
+    "age": 19,
+    "address": {
+        "street": "Byrd Rest",
+        "city": "Royland",
+        "state": "Wisconsin",
+        "zip": "44016"
+    },
+    "contact": {
+        "phone": "843-394-9688x553",
+        "servicePhone": "800806231"
+    },
+    "birthday": "2006-26-03",
+    "ip": "199.127.22.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern fact similar which state. Artist small white American.\nHe beat difficult.\nCenter upon to fine. During market somebody parent.",
+        "bio": "Point idea house important. Another them room specific scene early cause. Occur describe board professional student agree."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
