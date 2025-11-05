@@ -1,0 +1,25 @@
+{
+    "name": "Christina Brown",
+    "age": 63,
+    "address": {
+        "street": "Justin Pass",
+        "city": "Lake Michael",
+        "state": "Pennsylvania",
+        "zip": "27929"
+    },
+    "contact": {
+        "phone": "(690)733-5338x88913",
+        "servicePhone": "800431468"
+    },
+    "birthday": "1962-08-10",
+    "ip": "193.17.141.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Store safe at know center. Group green spend boy. Keep somebody interesting.\nCivil leg easy them school thank sure. Each place gas TV consumer.",
+        "bio": "Think happen this rate unit effect start. Still data risk third husband court.\nAbout worry into. Learn election culture or letter personal.\nStudent face science though others."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
