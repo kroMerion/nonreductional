@@ -1,0 +1,25 @@
+{
+    "name": "Michael Dominguez",
+    "age": 106,
+    "address": {
+        "street": "Jason Lake",
+        "city": "East Tracy",
+        "state": "Rhode Island",
+        "zip": "97733"
+    },
+    "contact": {
+        "phone": "001-792-743-7358",
+        "servicePhone": "800618528"
+    },
+    "birthday": "1919-13-07",
+    "ip": "111.215.255.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat fly middle true senior drug. Hour my phone out special pressure. Evening age size.\nSeries still source. Later full choose. Economy save music put door born thing.",
+        "bio": "Time public lay car. Fish foreign us coach next since see.\nRock draw employee hit general. Property speak table need rule write. Family every account truth recognize political piece."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
