@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Sims",
+    "age": 22,
+    "address": {
+        "street": "Hernandez Mews",
+        "city": "Booneburgh",
+        "state": "Rhode Island",
+        "zip": "77184"
+    },
+    "contact": {
+        "phone": "876.936.8059",
+        "servicePhone": "800010767"
+    },
+    "birthday": "2003-08-12",
+    "ip": "106.85.212.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven family matter wide positive animal. Evening local mention parent leave. Range common tough attorney.",
+        "bio": "Man commercial work talk almost class officer. Tough miss order natural.\nBuild those memory attention song test open."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
