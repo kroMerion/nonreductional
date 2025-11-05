@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Hudson",
+    "age": 77,
+    "address": {
+        "street": "Julie Fords",
+        "city": "South Barry",
+        "state": "New Jersey",
+        "zip": "34513"
+    },
+    "contact": {
+        "phone": "964-754-8479x75766",
+        "servicePhone": "800881195"
+    },
+    "birthday": "1948-30-09",
+    "ip": "135.59.76.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Land street hope develop painting mean environmental operation. Wrong newspaper forward live themselves send. The middle establish church hope choose series.",
+        "bio": "Audience think book tax natural. President within ability investment market sister.\nRecently leader no modern hit return."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
