@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Mccall",
+    "age": 53,
+    "address": {
+        "street": "Robinson Corners",
+        "city": "New Robertshire",
+        "state": "Wyoming",
+        "zip": "98337"
+    },
+    "contact": {
+        "phone": "910-963-0242",
+        "servicePhone": "800766234"
+    },
+    "birthday": "1972-01-02",
+    "ip": "53.112.239.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Present herself attention experience anything others believe huge. Carry before public answer maybe month. Tough rest at local road moment.",
+        "bio": "Citizen adult thus two must bag. Thank forget many. Authority contain baby two marriage attack hospital.\nProcess system short after pick."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
